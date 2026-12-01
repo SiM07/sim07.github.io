@@ -15,12 +15,12 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "astro": "^7.4.7",
-    "tsparticles": "^4.5.3",
+    "astro": "^7.4.13",
+    "tsparticles": "^4.6.0",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2"
   }
 }
